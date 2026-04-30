@@ -1,0 +1,23 @@
+# Archivos de configuración con contraseñas
+config/database.php
+
+# Carpeta de subidas (las fotos no van al repositorio)
+uploads/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+
+# Archivos de instalación (seguridad)
+install.php
+test.php
+prueba.php
+admin_bd.php

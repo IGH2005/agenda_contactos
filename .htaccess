@@ -1,0 +1,31 @@
+# 1. PERMITIR ARCHIVOS PHP PÚBLICOS PRIMERO
+<FilesMatch "^(index|crear|guardar|editar|actualizar|ver|eliminar)\.php$">
+    Require all granted
+</FilesMatch>
+
+# 2. PERMITIR ARCHIVOS DE IMAGEN (¡LO MÁS IMPORTANTE!)
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|ico)$">
+    Require all granted
+</FilesMatch>
+
+# 3. PERMITIR ARCHIVOS CSS
+<FilesMatch "\.css$">
+    Require all granted
+</FilesMatch>
+
+# 4. PERMITIR CARPETAS PÚBLICAS
+<Directory "css">
+    Require all granted
+</Directory>
+
+<Directory "uploads">
+    Require all granted
+</Directory>
+
+# 5. BLOQUEAR ARCHIVO DE CONFIGURACIÓN
+<Files "database.php">
+    Require all denied
+</Files>
+
+# 6. EVITAR LISTADO DE DIRECTORIOS
+Options -Indexes
